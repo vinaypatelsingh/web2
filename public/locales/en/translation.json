@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "news": "News",
+    "activities": "Activities",
+    "rules": "Rules & Regulations",
+    "membership": "Membership",
+    "complaint": "Complaint",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "All India Labour Welfare Sewa Sangh",
+    "subtitle": "Protecting Workers' Rights Across India",
+    "quote": "\"Aayan Murti with eyes open — Jan Seva teh Khori Desh Seva\"",
+    "cta_member": "Become a Member",
+    "cta_complaint": "File a Complaint"
+  },
+  "about_owner": {
+    "section_title": "About Our Leader",
+    "name": "Shri Aayan Murti",
+    "designation": "Founder & National President",
+    "bio": "A visionary leader dedicated to uplifting the rights and welfare of workers across India. With decades of experience in labour law and social reform, Shri Aayan Murti founded the All India Labour Welfare Sewa Sangh to provide a strong unified voice for millions of workers. His motto — 'Jan Seva teh Khori Desh Seva' — drives the organisation's mission every single day.",
+    "read_more": "Read More"
+  },
+  "news": {
+    "section_title": "Latest News",
+    "section_subtitle": "Stay updated with the latest from Bharat News 44 and across the nation",
+    "filter_national": "National",
+    "filter_state": "State",
+    "filter_district": "District",
+    "read_more": "Read More",
+    "view_all": "View All News",
+    "youtube_title": "Videos from Our Channel",
+    "youtube_btn": "Subscribe & View All Videos"
+  },
+  "activities": {
+    "section_title": "Our Activities",
+    "section_subtitle": "Making a difference across states and districts",
+    "state_title": "State Level Activities",
+    "district_title": "District Level Activities",
+    "filter_state": "Select State",
+    "filter_district": "Select District",
+    "view_details": "View Details"
+  },
+  "complaint": {
+    "section_title": "File a Complaint",
+    "section_subtitle": "We are here to help you resolve your labour issues",
+    "name": "Full Name",
+    "mobile": "Mobile Number",
+    "state": "State",
+    "district": "District",
+    "category": "Complaint Category",
+    "description": "Complaint Description",
+    "upload": "Upload Documents",
+    "submit": "Submit Complaint",
+    "tracking_id": "Your Complaint Tracking ID",
+    "categories": {
+      "wage": "Wage Dispute",
+      "harassment": "Harassment",
+      "unsafe": "Unsafe Conditions",
+      "legal": "Legal Issue",
+      "other": "Other"
+    },
+    "success": "Complaint submitted successfully! Your tracking ID is:",
+    "float_btn": "File Complaint"
+  },
+  "rules": {
+    "section_title": "Rules & Regulations",
+    "section_subtitle": "Know your rights and our organizational guidelines",
+    "labour_laws": "Labour Laws",
+    "member_rules": "Member Rules",
+    "code_of_conduct": "Code of Conduct",
+    "dispute_resolution": "Dispute Resolution",
+    "download_pdf": "Download PDF"
+  },
+  "membership": {
+    "section_title": "Join Our Family",
+    "section_subtitle": "Become part of India's premier labour welfare organisation",
+    "eligibility_title": "Who Can Join?",
+    "rights_title": "Your Member Benefits",
+    "cta_title": "Ready to Join?",
+    "cta_subtitle": "Become a member today and protect your workers' rights",
+    "join_btn": "Apply for Membership",
+    "name": "Full Name",
+    "age": "Age",
+    "address": "Address",
+    "state": "State",
+    "district": "District",
+    "occupation": "Occupation",
+    "id_number": "Aadhaar / ID Number",
+    "fee": "Membership Fee",
+    "pay_btn": "Pay & Register",
+    "success": "Welcome! Your membership has been registered."
+  },
+  "contact": {
+    "section_title": "Contact Us",
+    "section_subtitle": "Get in touch with our team",
+    "address": "National Headquarters",
+    "phone": "Phone",
+    "email": "Email",
+    "name": "Your Name",
+    "email_field": "Email Address",
+    "mobile": "Mobile",
+    "message": "Your Message",
+    "send": "Send Message",
+    "success": "Message sent successfully! We will get back to you shortly."
+  },
+  "footer": {
+    "tagline": "Protecting Workers' Rights. Serving the Nation.",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us",
+    "copyright": "© 2024 All India Labour Welfare Sewa Sangh. All Rights Reserved.",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "required": "This field is required",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close"
+  }
+}
